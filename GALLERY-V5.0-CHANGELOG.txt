@@ -1,0 +1,27 @@
+Ratna's Kindergarten V5.0 – Gallery Page Corrections
+
+Changes:
+- Removed WooCommerce and comparison-bar assets, scripts, markup and floating controls from the Gallery page.
+- Removed leftover product-search controls and the unused mobile search overlay.
+- Changed the Pages dropdown to a direct Gallery navigation item.
+- Replaced the fictional header phone CTA with a Contact Us link.
+- Removed fictional Los Angeles address, opening hours and demo email from the footer.
+- Removed the non-functional newsletter form and placeholder social icon links.
+- Replaced Case-Themes copyright with Ratna's Kindergarten copyright.
+- Removed transparent 1x1 image placeholders that rendered as blank decorative artwork.
+- Kept all 12 supplied Gallery photographs and their local paths.
+- Added defensive Gallery-only CSS cleanup rules.
+
+Not changed:
+- Approved homepage file and homepage styles.
+- Contact page file and route.
+- The existing Littleo Gallery section order and core layout.
+
+Known limitation:
+- Original Littleo decorative artwork/background image files were not supplied. The missing artwork is not replaced with unrelated imagery. The pink admission CTA section may therefore still have open visual space.
+
+Verification:
+- ZIP integrity checked.
+- All 12 Gallery image references point to files included in the ZIP.
+- No remaining WooCommerce comparison strings, fake LA contact details, or Case-Themes copyright in Gallery HTML.
+- No production build or browser screenshot test performed.

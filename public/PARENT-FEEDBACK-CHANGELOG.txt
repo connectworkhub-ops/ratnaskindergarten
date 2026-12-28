@@ -1,0 +1,8 @@
+V6.2.0 – Parent Feedback page
+- Added Parent Feedback page using the supplied Littleo Testimonial HTML as the structural reference.
+- Reused the shared header/footer; connected Parent Feedback menu links to /parent-feedback/.
+- Preserved the original carousel layout and slider controls.
+- Replaced demo testimonial names, quotes, locations and ratings with explicit placeholders until real, approved parent feedback is supplied.
+- Used already-bundled local preschool photographs in the carousel.
+- Added /parent-feedback/ Next.js route and page-specific placeholder CSS.
+- No changes to Home, Gallery, Contact, FAQ or Our Educators page content.

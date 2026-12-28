@@ -1,0 +1,16 @@
+Ratna's Kindergarten – V5.2.11
+
+Scope: Contact intro copy and removal of the floating Littleo demo quick-links toolbar.
+
+Changes:
+- Split the Contact intro sentence into two deliberate, balanced rows:
+  “Questions about admissions or our” / “kindergarten? Send us a message.”
+- Added Contact-page-only CSS for the two-line copy.
+- Removed the Case-Themes floating demo toolbar markup, stylesheet and script from the Contact page.
+- Removed the toolbar stylesheet and script references from the Home page.
+- Verified the Gallery page contains no demo toolbar markup or references.
+
+Preserved:
+- Contact form and other Contact content.
+- Shared header/footer and sticky navigation.
+- Gallery and Home page design/content (except removing the imported demo-toolbar assets).

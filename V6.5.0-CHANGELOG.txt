@@ -1,0 +1,34 @@
+Ratna's Kindergarten — V6.5.0 CSS Localised
+Baseline: V6.4.0 – Local Images
+
+Completed: local stylesheet integration
+- Downloaded 35 unique Littleo-hosted CSS stylesheets into public/littleo-vendor/.
+- Downloaded 93 supporting CSS font, icon and image files. One asset already existed in V6.4.0 and was reused.
+- Reused one stylesheet that was already stored locally.
+- Rewrote stylesheet links in all six production pages to local project paths.
+- Updated local CSS url() references when corresponding asset files were successfully downloaded.
+- Retained all 20 active legacy stylesheets under public/littleo-css/ and the Ratna-specific page CSS files.
+
+Preserved
+- Six page bodies and all non-stylesheet markup (page files were identical to V6.4.0 after stylesheet link tags were normalised).
+- Shared header/footer, navigation, logos, 12 Gallery photographs, 83 local media files and school illustration.
+- Existing Next.js routes and application source.
+
+Verification
+- All 58 unique local stylesheet paths linked by production HTML exist.
+- All local CSS url() asset references resolve to files.
+- 129 recorded downloaded/reused file hash entries checked; no hash mismatches or missing files.
+- 34 asset download failures remain (20 unique source URLs), all HTTP 404 responses. The failed URLs remain in CSS rather than being guessed or replaced.
+- Uploaded ZIP integrity check passed. JavaScript/MJS syntax checks passed for project JS files outside vendor source.
+
+Project packaging
+- node_modules intentionally excluded from the portable ZIP because the supplied copy contained Windows-specific installed binaries. Run npm ci on the target machine using package-lock.json. package.json and package-lock.json both identify version 6.5.0.
+
+Not performed
+- No production Next.js build or live browser visual regression test was run.
+
+Licence note
+- Font Awesome Pro styles/fonts were downloaded from the theme/plugin source. Confirm the applicable licence allows self-hosting and production use before deployment.
+
+Next stage
+- Audit and localise Littleo-hosted JavaScript dependencies; separately review and remove unneeded WordPress/plugin/WooCommerce dependencies only after DOM/use verification.

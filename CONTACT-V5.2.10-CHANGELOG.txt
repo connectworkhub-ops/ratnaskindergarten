@@ -1,0 +1,11 @@
+V5.2.10 – Contact heading, artwork clearance and map destination
+
+Scope: public/ratna-contact-us.html and public/littleo-css/contact-get-in-touch.css only.
+
+Changes:
+- Set the Get in Touch heading to two intentional lines: “Get in Touch with” and “Ratna’s Kindergarten”.
+- Widened the desktop left content column to support the intended two-line heading without redesigning the section. Tablet/mobile columns remain stacked and responsive.
+- Moved only the lower contact-detail row (Office Address and Opening Hour) upward to clear the contact-effect1 bee artwork; the adjustment is smaller on tablet and mobile.
+- Updated the embedded map to the destination resolved from the supplied Google Maps link and made the Office Address item open that exact maps.app.goo.gl URL in a new tab.
+
+No homepage, Gallery page, shared header/footer, form markup, sticky navigation or other page content was changed.

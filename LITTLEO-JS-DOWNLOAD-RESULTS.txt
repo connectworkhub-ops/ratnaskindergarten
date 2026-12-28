@@ -1,0 +1,41 @@
+Ratna Kindergarten — Littleo JavaScript localisation result (V6.6.0)
+Generated: 2026-11-18T12:10:00.000Z
+Production pages scanned: 6
+Script src references scanned: 214
+Unique Littleo source URL variants: 64
+Unique Littleo JavaScript files stored locally: 58
+Littleo script-src references localised: 207
+Project-owned script-src references retained: 7
+Root-path source variants resolved through /littleo/ fallback: 6
+Unresolved JavaScript source references: 0
+External script-src references left untouched: 0
+
+Page rewrite status:
+- ratna-contact-us.html: 49 Littleo script src values localised; emoji fallback setting localised
+- ratna-faq.html: 31 Littleo script src values localised
+- ratna-gallery.html: 6 root-relative Littleo/WordPress script src values mapped to local files
+- ratna-homepage.html: 58 Littleo script src values localised
+- ratna-our-educators.html: 30 Littleo script src values localised
+- ratna-parent-feedback.html: 33 Littleo script src values localised
+
+Root-path fallback resolutions:
+- https://demo.casethemes.net/wp-includes/js/jquery/jquery.min.js?ver=3.7.1 -> /littleo-js/littleo/wp-includes/js/jquery/jquery.min.js (resolved from https://demo.casethemes.net/littleo/wp-includes/js/jquery/jquery.min.js?ver=3.7.1; 87553 bytes; sha256 cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf)
+- https://demo.casethemes.net/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1 -> /littleo-js/littleo/wp-includes/js/jquery/jquery-migrate.min.js (resolved from https://demo.casethemes.net/littleo/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1; 13577 bytes; sha256 5274f11e6fb32ae0cf2dfb9f8043272865c397a7c4223b4cfa7d50ea52fbde89)
+- https://demo.casethemes.net/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js?ver=2.0.5 -> /littleo-js/littleo/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js (resolved from https://demo.casethemes.net/littleo/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js?ver=2.0.5; 12198 bytes; sha256 214674cc77aba35ab3567b88e2739fd08e8e96c61d279559ad61874069683ea0)
+- https://demo.casethemes.net/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js?ver=4.3.2 -> /littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js (resolved from https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js?ver=4.3.2; 23186 bytes; sha256 b988fa9f49a827ea9e370928141eea3bbc6de3bb8ba09be948ae80352c3a906d)
+- https://demo.casethemes.net/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js?ver=4.3.2 -> /littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js (resolved from https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js?ver=4.3.2; 24570 bytes; sha256 4bafd11c752be817df7d0a1bf792465c6198e5d957700e64fb6263affb784f1f)
+- https://demo.casethemes.net/wp-includes/js/wp-emoji-release.min.js?ver=7.1.2 -> /littleo-js/littleo/wp-includes/js/wp-emoji-release.min.js (resolved from https://demo.casethemes.net/littleo/wp-includes/js/wp-emoji-release.min.js?ver=7.1.2; 22752 bytes; sha256 063840b4b3f5869e0f0d078bab8bd29cfb3a59ee85e8e3edbbec35a8fe846fd3)
+
+Validation:
+- All 58 downloaded JS file hashes match the source manifest.
+- All 58 downloaded JavaScript files pass node --check.
+- All 214 script src references across the six production pages resolve to local files.
+- No remote Littleo script src references remain in the six production HTML pages.
+- Script order and non-src attributes are preserved; vendor scripts are not removed or reordered.
+
+Original downloader report:
+- See LITTLEO-JS-DOWNLOAD-RESULTS-ORIGINAL.txt for the initial six HTTP 404 responses. Those were root-path URLs; the valid /littleo/ installation files were already downloaded and are now used locally.
+
+Not verified in this workspace:
+- npm run build / production Next.js build.
+- Live browser interaction and responsive regression test after this JS source change.

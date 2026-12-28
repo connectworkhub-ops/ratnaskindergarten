@@ -1,0 +1,12 @@
+V5.2.9 – Contact Get in Touch layout and details correction
+
+Scope: ratna-contact-us.html and littleo-css/contact-get-in-touch.css only.
+
+Changes:
+- Aligned REQUEST ENROLLMENT vertically inside the blue form-heading strip.
+- Corrected the left heading and intro widgets so they use the full available column width rather than wrapping into narrow columns.
+- Kept the school name together on the heading's second line; the shorter intro copy now uses the intended two-line rhythm and lifts the contact details clear of contact-effect1.png.
+- Updated Phone No. to +91 8879023377 and made its phone icon a tel: link.
+- Updated Opening Hour to Mon - Fri (9am-9pm), Sun- Closed.
+
+No homepage, Gallery page, shared header/footer, sticky-header code, Contact banner or footer markup was changed.

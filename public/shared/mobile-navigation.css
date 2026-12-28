@@ -1,0 +1,271 @@
+/*
+ * Ratna's Kindergarten — canonical Littleo mobile side menu.
+ *
+ * This is the shared mobile drawer appearance used by Home and Contact Us,
+ * applied after every page's own stylesheets. Keep this file as the only
+ * page-independent source for the mobile side drawer.
+ */
+@media screen and (max-width: 1200px) {
+  /* Prevent the page behind the open drawer from scrolling on touch devices. */
+  body.body-overflow {
+    overflow: hidden !important;
+    overscroll-behavior: none !important;
+  }
+
+  #pxl-header-elementor .pxl-header-elementor-main,
+  #pxl-header-elementor .pxl-header-elementor-sticky {
+    display: none !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile {
+    display: block !important;
+    position: relative !important;
+    z-index: 10020 !important;
+  }
+
+  /* Restore Littleo's mobile sticky-header state. The base rule above must not
+     prevent the sticky class from changing the header to fixed positioning. */
+  #pxl-header-elementor #pxl-header-mobile.pxl-header-mobile-fixed {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 10020 !important;
+    background-color: #f2fff8 !important;
+    box-shadow: 0 2px 18px rgba(0, 0, 0, 0.08) !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile #pxl-nav-mobile {
+    display: flex !important;
+    position: absolute !important;
+    top: 50% !important;
+    right: 15px !important;
+    z-index: 10026 !important;
+    align-items: center !important;
+    transform: translateY(-50%) !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    touch-action: manipulation;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-nav-mobile-button {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    touch-action: manipulation;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-menu {
+    position: fixed !important;
+    top: 0 !important;
+    right: auto !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    max-width: min(320px, 86vw) !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    margin: 0 !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    z-index: 10024 !important;
+    transform: translateX(-100%) !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    background-color: var(--body_bg-color, #FFF5E9) !important;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08) !important;
+    transition: transform 0.25s cubic-bezier(0.645, 0.045, 0.355, 1), opacity 0.25s ease, visibility 0.25s ease !important;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-menu.active {
+    transform: translateX(0) !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-menu-backdrop {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 10023 !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    background: rgba(0, 0, 0, 0.6) !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    cursor: pointer !important;
+    transition: opacity 0.25s ease, visibility 0.25s ease !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-menu.active + .pxl-header-menu-backdrop {
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-menu-scroll {
+    box-sizing: border-box !important;
+    min-height: 100% !important;
+    padding: 40px 35px 48px !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-logo-mobile {
+    margin-bottom: 35px !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-logo-mobile img {
+    display: block;
+    width: 100px;
+    max-width: 100%;
+    height: auto !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-mobile-search {
+    display: block !important;
+    margin-bottom: 20px !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-mobile-search form {
+    position: relative !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-mobile-search .search-field {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: 44px !important;
+    padding: 0 52px 0 22px !important;
+    border: 1px solid var(--primary-color, #2C4073) !important;
+    background: transparent !important;
+    color: var(--secondary-color, #4A4A4A) !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-mobile-search .search-submit {
+    position: absolute !important;
+    top: 0 !important;
+    right: 5px !important;
+    width: 44px !important;
+    height: 44px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    color: var(--secondary-color, #4A4A4A) !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-nav,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary li.menu-item {
+    position: relative !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary li.menu-item > a {
+    display: block !important;
+    min-height: 46px !important;
+    padding: 0 38px 0 0 !important;
+    border: 0 !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+    color: var(--secondary-color, #4A4A4A) !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    line-height: 46px !important;
+    text-decoration: none !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary li.menu-item > a:hover,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary li.menu-item > a.current,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary li.menu-item.current_page_item > a,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary li.menu-item.current-menu-item > a,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary li.menu-item.current_page_ancestor > a,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary li.menu-item.current-menu-ancestor > a {
+    color: var(--primary-color, #2C4073) !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary .sub-menu,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary .children {
+    position: relative !important;
+    display: none !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary .sub-menu.active,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary .children.active {
+    display: block !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary .sub-menu li a,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-primary .children li a {
+    padding-left: 14px !important;
+    font-weight: 500 !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-toggle {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    position: absolute !important;
+    top: 9px !important;
+    right: 0 !important;
+    width: 28px !important;
+    height: 28px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 3px !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+    color: var(--secondary-color, #4A4A4A) !important;
+    font-size: 10px !important;
+    line-height: 28px !important;
+    text-align: center !important;
+    cursor: pointer !important;
+    transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-toggle::before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.2s ease;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-toggle.active::before {
+    transform: translateY(2px) rotate(225deg);
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-close {
+    position: absolute !important;
+    top: 12px !important;
+    right: 16px !important;
+    z-index: 2 !important;
+  }
+
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-toggle:focus-visible,
+  #pxl-header-elementor #pxl-header-mobile .pxl-nav-mobile-button:focus-visible,
+  #pxl-header-elementor #pxl-header-mobile .pxl-menu-close:focus-visible {
+    outline: 2px solid var(--primary-color, #2C4073) !important;
+    outline-offset: 3px !important;
+  }
+}
+
+@media (max-width: 575px) {
+  #pxl-header-elementor #pxl-header-mobile .pxl-header-menu-scroll {
+    padding-right: 26px !important;
+    padding-left: 26px !important;
+  }
+}

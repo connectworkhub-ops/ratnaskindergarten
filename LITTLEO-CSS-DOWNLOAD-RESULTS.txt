@@ -1,0 +1,57 @@
+Ratna Kindergarten — Littleo CSS localisation result
+Generated: 2026-11-18T11:15:59.912Z
+Production pages scanned: 6
+Stylesheets downloaded: 35
+Stylesheets reused: 1
+CSS assets downloaded: 93
+CSS assets reused (including V6.4 local media): 1
+Failed stylesheet downloads: 0
+Failed CSS asset downloads: 34
+External non-Littleo URLs left untouched: 0
+
+Page rewrite status:
+- ratna-contact-us.html: updated
+- ratna-faq.html: updated
+- ratna-gallery.html: updated
+- ratna-homepage.html: updated
+- ratna-our-educators.html: updated
+- ratna-parent-feedback.html: updated
+
+Failures:
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/remove-dark.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/close-dark.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/curve.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/remove.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/trash.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/curve.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/share.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/printer.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/add.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/filter.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/checkbox-dark.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/placeholder.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/remove-dark.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/curve.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/curve.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/images/close.svg — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/bg-timetable.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/bf-im.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/h1-star.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/h4-bg-banner.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/h1-star2.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/h1-bg-banner.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/thumb-mask.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/thumb-mask.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/logo-big.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/bg-timetable.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/bf-im.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/h1-star.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/h4-bg-banner.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/h1-star2.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/h1-bg-banner.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/thumb-mask.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/thumb-mask.png — HTTP 404 Not Found
+- asset: https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/img/logo-big.png — HTTP 404 Not Found
+
+External references left untouched:
+- None

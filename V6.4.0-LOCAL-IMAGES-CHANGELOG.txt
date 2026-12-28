@@ -1,0 +1,20 @@
+Ratna's Kindergarten — V6.4.0 Local Images
+
+Baseline: V6.3.4 updated asset-audit project supplied by the user.
+
+Changes in this release:
+- Integrated all 83 successfully downloaded image/media assets into public/ratna-assets/media/.
+- Rewrote local HTML/CSS references to use /ratna-assets/media/ paths.
+- Preserved the 12 existing local Gallery photographs and Ratna brand assets.
+- Standardised favicon and Apple touch icon references on all six pages to Ratna's approved colour logo.
+- Updated package version to 6.4.0.
+- No page section, content, layout, header, footer, menu or interaction redesign was performed.
+
+Verification:
+- 83/83 downloaded files present and SHA-256 hashes match the user's download result report.
+- No remaining remote Littleo wp-content/uploads image URLs in the active public HTML/CSS/JS source.
+- No broken /ratna-assets/media local references detected.
+- ZIP integrity check passed after packaging.
+
+Remaining Littleo dependencies are documented in LITTLEO-DEPENDENCY-STATUS-V6.4.md.
+A production build and browser visual test have not been performed in this environment.

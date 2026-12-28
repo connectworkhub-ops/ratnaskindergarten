@@ -1,0 +1,969 @@
+{
+  "generatedAt": "2026-11-18T12:10:00.000Z",
+  "projectBaseline": "V6.5.0",
+  "note": "Completed V6.6.0 localization. 58 unique JS files are local. Six domain-root WordPress URL variants that returned 404 were mapped to the same relative path and version under the /littleo/ installation prefix. Script order and non-src attributes are preserved; no vendor scripts are removed.",
+  "stats": {
+    "pagesScanned": 6,
+    "scriptSrcReferences": 214,
+    "uniqueScriptSources": 64,
+    "scriptsDownloaded": 58,
+    "scriptsReused": 0,
+    "failedScriptDownloads": 0,
+    "emojiConfigReferencesLocalised": 2,
+    "externalReferencesLeftUntouched": 0,
+    "scriptSourcesResolvedViaFallback": 6,
+    "littleoScriptSrcReferencesLocalized": 207,
+    "projectLocalScriptSrcReferences": 7
+  },
+  "pages": [
+    {
+      "page": "ratna-contact-us.html",
+      "scriptSrcReferences": 50,
+      "scriptSrcRewritten": 49,
+      "changed": true,
+      "emojiFallbackLocalized": true
+    },
+    {
+      "page": "ratna-faq.html",
+      "scriptSrcReferences": 32,
+      "scriptSrcRewritten": 31,
+      "changed": true
+    },
+    {
+      "page": "ratna-gallery.html",
+      "scriptSrcReferences": 8,
+      "scriptSrcRewritten": 6,
+      "changed": true
+    },
+    {
+      "page": "ratna-homepage.html",
+      "scriptSrcReferences": 59,
+      "scriptSrcRewritten": 58,
+      "changed": true
+    },
+    {
+      "page": "ratna-our-educators.html",
+      "scriptSrcReferences": 31,
+      "scriptSrcRewritten": 30,
+      "changed": true
+    },
+    {
+      "page": "ratna-parent-feedback.html",
+      "scriptSrcReferences": 34,
+      "scriptSrcRewritten": 33,
+      "changed": true
+    }
+  ],
+  "results": [
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/case-addons/assets/js/libs/isotope.pkgd.min.js?ver=3.0.6",
+      "local": "/littleo-js/littleo/wp-content/plugins/case-addons/assets/js/libs/isotope.pkgd.min.js",
+      "bytes": 35445,
+      "sha256": "081ae9baaacc857c1c2cb51de6dbd0e1eb811c2761ef01a50df373f2f6eefe22",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-homepage.html",
+        "ratna-our-educators.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/case-addons/assets/js/libs/swiper/v8/swiper.min.js?ver=8.4.5",
+      "local": "/littleo-js/littleo/wp-content/plugins/case-addons/assets/js/libs/swiper/v8/swiper.min.js",
+      "bytes": 143709,
+      "sha256": "2ac3af00c283c0b2ae6108fa83a2053e51274a2a812fb063916cbe19bc4f96b5",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-homepage.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js?ver=2.0.5",
+      "local": "/littleo-js/littleo/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js",
+      "bytes": 12198,
+      "sha256": "214674cc77aba35ab3567b88e2739fd08e8e96c61d279559ad61874069683ea0",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/case-addons/assets/js/main.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/plugins/case-addons/assets/js/main.js",
+      "bytes": 889,
+      "sha256": "415d1f7dfd540a30a3df91ba1052ec44456d68e16cac92bc88d2b8df1dc66369",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+      "local": "/littleo-js/littleo/wp-content/plugins/contact-form-7/includes/js/index.js",
+      "bytes": 13452,
+      "sha256": "ddcce687729cb358abf9d0d8e1217a097859be2b0d18c23d7c851b38c87bc9c0",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+      "local": "/littleo-js/littleo/wp-content/plugins/contact-form-7/includes/swv/js/index.js",
+      "bytes": 12512,
+      "sha256": "29fdd17a7002a2e1bbd9b33adafc53457c64006b5aca8f6e4dbf907de35433ca",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js",
+      "bytes": 23186,
+      "sha256": "b988fa9f49a827ea9e370928141eea3bbc6de3bb8ba09be948ae80352c3a906d",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js",
+      "bytes": 24570,
+      "sha256": "4bafd11c752be817df7d0a1bf792465c6198e5d957700e64fb6263affb784f1f",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/chunks/lightbox-lightbox.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/lightbox-lightbox.min.js",
+      "bytes": 78316,
+      "sha256": "b82b9b986c077b84504806a46d180c2fe65b29cf514ed5db27744c736714b00e",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/js/frontend-modules.min.js",
+      "bytes": 53086,
+      "sha256": "2636846470306c226883fb4ede46a96d71a54454d6c8b1bd9e26e6baf72db965",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/js/frontend.min.js",
+      "bytes": 60022,
+      "sha256": "bbfe6403b4ddba29284c72d20f000154d04588d60850fc39a6fd65861c6d83e6",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js",
+      "bytes": 103,
+      "sha256": "8d2011a2a7c0d96582f8495b69b6e5f56432ed8b5095cf7aac7e2f259ea2fbfb",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js?ver=4.9.3",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js",
+      "bytes": 11622,
+      "sha256": "30770e96ca66d9f13e483db507cef243b0602cbd356bc98a0b5aebf89717bcd2",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js",
+      "bytes": 2752,
+      "sha256": "1030dee6b293cd2f1331f5355130a5db48929f961ba7409a4d4ce83c73caefdd",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/js/frontend.js?ver=6.7.0",
+      "local": "/littleo-js/littleo/wp-content/plugins/woo-smart-compare/assets/js/frontend.js",
+      "bytes": 37586,
+      "sha256": "c5ca3ba12432cde668a6dfae11bd70cec7bdf60084685e76ef9ec29d1664293d",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/js/perfect-scrollbar.jquery.min.js?ver=6.7.0",
+      "local": "/littleo-js/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/js/perfect-scrollbar.jquery.min.js",
+      "bytes": 25332,
+      "sha256": "52021253d22a3ebd3cde96cb996eae15dba9aae3218b87d464f80226dcb9faae",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/print/jQuery.print.js?ver=6.7.0",
+      "local": "/littleo-js/littleo/wp-content/plugins/woo-smart-compare/assets/libs/print/jQuery.print.js",
+      "bytes": 12529,
+      "sha256": "4f2c15cfd4df53b65a5646f2410ef139754ca8802dbafaf5ae68013dfe8d1d18",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-compare/assets/libs/table-head-fixer/table-head-fixer.js?ver=6.7.0",
+      "local": "/littleo-js/littleo/wp-content/plugins/woo-smart-compare/assets/libs/table-head-fixer/table-head-fixer.js",
+      "bytes": 13268,
+      "sha256": "669a69b1b03a001c369bc927ccb87aeb47fe8b3c85842c64bfdc035ccf73b673",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woo-smart-wishlist/assets/js/frontend.js?ver=6.2.0",
+      "local": "/littleo-js/littleo/wp-content/plugins/woo-smart-wishlist/assets/js/frontend.js",
+      "bytes": 65292,
+      "sha256": "929f7d528efcbd0513f88f82cc61a93e2a720d91410d8fc352d6284d10efc092",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.1.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "bytes": 4350,
+      "sha256": "fca8dd4ee9c93f33dc3149e2c78aec8a28c54036faaf19c7b0ac9ca32293c070",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.1.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "bytes": 2439,
+      "sha256": "0eb862a5891526d089b727fdfa30222cca4b4d75b5835727bf57df17436256f6",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.1.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "bytes": 4281,
+      "sha256": "a83bd8463b628e661482010504cbb69143b13461a0178cb4f7b929aa28efa96f",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.1.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "bytes": 9636,
+      "sha256": "d151f8c0b2659cfb63704d68654ad8d9437ae9da4410536f63ddec21689a0620",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.1.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "bytes": 1720,
+      "sha256": "8b083f64f2e9e8ac445c730dfce7013cc6449ce155fd1c2f42b60edba4ecb4b1",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.1.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "bytes": 15315,
+      "sha256": "c50a0b33030ba0ec063be642c297f48af94359e2222ff140817248d591faf837",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/cookie.js?ver=1.4.1",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/cookie.js",
+      "bytes": 4254,
+      "sha256": "8b9e95816b7ea9baad40f43aefc979220f5d6c51d2cadc8cf904cd972a20f855",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/distortion.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/distortion.js",
+      "bytes": 10164,
+      "sha256": "756eeb1977427e1d24b7a9502a0e95532c0709427ca16575791023122c07fb18",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/gsap.min.js?ver=3.5.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/gsap.min.js",
+      "bytes": 61069,
+      "sha256": "f79d201fbb04fd320f9fc7f3797e7fe9cf516a8a37569bed53adf9130ebdf67c",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/imagesloaded.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/imagesloaded.js",
+      "bytes": 37302,
+      "sha256": "93844e8308751948762c77c2c60f13facb10eeffdb53eccdfa6e854a5c2270b4",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/jarallax.min.js?ver=1.1.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/jarallax.min.js",
+      "bytes": 10902,
+      "sha256": "e5d357a3a71ab744cb9e7db3e43bda0ab20522627bbaafca6dd80b14a7696bc0",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/jprelaoder.min.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/jprelaoder.min.js",
+      "bytes": 7064,
+      "sha256": "5c954c6d0d808f97d7a9e5ef67dbf19e0880de60b7802810a309dbac707a272a",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/magnific-popup.min.js?ver=1.1.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/magnific-popup.min.js",
+      "bytes": 20216,
+      "sha256": "3fddc6d28aba3c13d64cfd4847c333ff48c71d4a5a58bd1a0494ca6ae8ac1bb4",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/modernizr.min.js?ver=all",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/modernizr.min.js",
+      "bytes": 11084,
+      "sha256": "d2b82e612d2a812e8be2a57300dab8923c4f2edbe7a799e7da70791b595646fe",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/nice-select.min.js?ver=all",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/nice-select.min.js",
+      "bytes": 2945,
+      "sha256": "b73acfa96127f9a41a2c76fcf2196d37ff818460d02d48415770979eb59e4f3a",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/parallax-background.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/parallax-background.js",
+      "bytes": 16967,
+      "sha256": "58d59749451bc485884c8c176a5c0a43b09daececa607725f603cfb182d085e3",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/parallax-scroll.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/parallax-scroll.js",
+      "bytes": 10905,
+      "sha256": "ad4a9f4199eb16241e9468c1c381d91c09048614126cb75c52662bc2285425f0",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/scroll-trigger.js?ver=3.10.5",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/scroll-trigger.js",
+      "bytes": 38409,
+      "sha256": "d1dff2d570daee5ada2af2ac2942bb149b3ee32ed300effcad646ca62422f1c3",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/split-text.js?ver=3.6.1",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/split-text.js",
+      "bytes": 15495,
+      "sha256": "5c603d5d79293463d104d2b68c81c201ef8074d7dd17d48317b13ee7dd2015fe",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/tilt.min.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/tilt.min.js",
+      "bytes": 8965,
+      "sha256": "48c90acd53180fdf66eac22319c0ce3a6990aeeebd654f84bdd3767a26a1e000",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/tweenmax.min.js?ver=2.1.2",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/tweenmax.min.js",
+      "bytes": 115897,
+      "sha256": "a863a77e9ee263a0ec9c1e792bb33ed0f663582b7369f472261df7b6040990c4",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/libs/wow.min.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/libs/wow.min.js",
+      "bytes": 8971,
+      "sha256": "44dc90566ee47db3aad870a75a34d42fb1a38a2b6093b83bbfb44993a9034152",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/assets/js/theme.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/assets/js/theme.js",
+      "bytes": 68042,
+      "sha256": "ada7160011740fe92c89db0cc257c9df274ec6aeb0b1acf086e5b85dd8cd7732",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/elements/widgets/js/accordion.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/elements/widgets/js/accordion.js",
+      "bytes": 1096,
+      "sha256": "4232570d245c390f521bd98a1f7ddb05d091189dbcd1e53f31594fcfafd55526",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/elements/widgets/js/carousel.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/elements/widgets/js/carousel.js",
+      "bytes": 24418,
+      "sha256": "d24d9b7164db9ab4e096dc511bb6c744bd39e3a54fa09fd5df151f3d00e4e205",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-homepage.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/elements/widgets/js/elementor.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/elements/widgets/js/elementor.js",
+      "bytes": 29761,
+      "sha256": "60cc4a0e64ec3800cba0ce8ef90bb02ef674337b5b4666dbc1aef089cc7d915f",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/elements/widgets/js/grid.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/elements/widgets/js/grid.js",
+      "bytes": 8935,
+      "sha256": "de640903db5a32fa593894d0333b874bca9e44f7f874ce8619cc6175d150105d",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-homepage.html",
+        "ratna-our-educators.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/elements/widgets/js/pxl-countdown.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/elements/widgets/js/pxl-countdown.js",
+      "bytes": 2732,
+      "sha256": "24e7ceffc20f357f3d3adc7f18ba50178fc3eb9fcc68adcae61e22b7d9ecb06f",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/elements/widgets/js/Snap.svg.js?ver=0.4.1",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/elements/widgets/js/Snap.svg.js",
+      "bytes": 76692,
+      "sha256": "e563b9372eb004338ff755d61afb772db3836e05d27a466dff72107c4138571d",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-content/themes/littleo/woocommerce/js/woocommerce.js?ver=1.0.0",
+      "local": "/littleo-js/littleo/wp-content/themes/littleo/woocommerce/js/woocommerce.js",
+      "bytes": 8007,
+      "sha256": "0cc02b75a1debd806192aa9d6e3d8607049a5f70bd0bcc52eb77457b7af907c6",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+      "local": "/littleo-js/littleo/wp-includes/js/dist/hooks.min.js",
+      "bytes": 5107,
+      "sha256": "fc774906082b59dedcfc55b8ef127783b6d056578ff4586a8ebbdb81bbe286f1",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+      "local": "/littleo-js/littleo/wp-includes/js/dist/i18n.min.js",
+      "bytes": 5791,
+      "sha256": "5083905862c2b7aa8a84c4f2313d359d2288fb25fbe1ff577fa7325eff2ed2d9",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+      "local": "/littleo-js/littleo/wp-includes/js/imagesloaded.min.js",
+      "bytes": 5520,
+      "sha256": "b65b3de1bc923b9355248a0d941a0eaee15dfb9a6b8eadb51323a8df6189dcd1",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "local": "/littleo-js/littleo/wp-includes/js/jquery/jquery-migrate.min.js",
+      "bytes": 13577,
+      "sha256": "5274f11e6fb32ae0cf2dfb9f8043272865c397a7c4223b4cfa7d50ea52fbde89",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "local": "/littleo-js/littleo/wp-includes/js/jquery/jquery.min.js",
+      "bytes": 87553,
+      "sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+      "local": "/littleo-js/littleo/wp-includes/js/jquery/ui/core.min.js",
+      "bytes": 18674,
+      "sha256": "b7a27a4b4abfc300eaf7d9151afeef8df2663d98586e38f59f91bbe98ef30af7",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-faq.html",
+        "ratna-homepage.html",
+        "ratna-our-educators.html",
+        "ratna-parent-feedback.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+      "local": "/littleo-js/littleo/wp-includes/js/jquery/ui/mouse.min.js",
+      "bytes": 3297,
+      "sha256": "7719ed89b8e03dc6cad563107c6ce580cd366bd8f43e6dc0ce45d16c3b6ba315",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/jquery/ui/sortable.min.js?ver=1.14.2",
+      "local": "/littleo-js/littleo/wp-includes/js/jquery/ui/sortable.min.js",
+      "bytes": 25321,
+      "sha256": "44b4f801e5ce3dfdf4f7c0a9aa51d22c4c1ec8d230c6d32f7c005debda6a6d12",
+      "status": "downloaded",
+      "sourceKind": "script-src",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    },
+    {
+      "type": "javascript",
+      "source": "https://demo.casethemes.net/littleo/wp-includes/js/wp-emoji-release.min.js?ver=7.1.2",
+      "local": "/littleo-js/littleo/wp-includes/js/wp-emoji-release.min.js",
+      "bytes": 22752,
+      "sha256": "063840b4b3f5869e0f0d078bab8bd29cfb3a59ee85e8e3edbbec35a8fe846fd3",
+      "status": "downloaded",
+      "sourceKind": "script-src-and-emoji-config",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-homepage.html"
+      ]
+    }
+  ],
+  "failures": [],
+  "externalReferencesLeftUntouched": [],
+  "fallbacks": [
+    {
+      "source": "https://demo.casethemes.net/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "resolvedFrom": "https://demo.casethemes.net/littleo/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "local": "/littleo-js/littleo/wp-includes/js/jquery/jquery.min.js",
+      "usedBy": [
+        "ratna-gallery.html"
+      ],
+      "bytes": 87553,
+      "sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
+      "status": "mapped-to-existing-littleo-install-file",
+      "reason": "The exact domain-root URL returned HTTP 404; the same WordPress-relative path and version was available under the Littleo installation prefix."
+    },
+    {
+      "source": "https://demo.casethemes.net/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "resolvedFrom": "https://demo.casethemes.net/littleo/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "local": "/littleo-js/littleo/wp-includes/js/jquery/jquery-migrate.min.js",
+      "usedBy": [
+        "ratna-gallery.html"
+      ],
+      "bytes": 13577,
+      "sha256": "5274f11e6fb32ae0cf2dfb9f8043272865c397a7c4223b4cfa7d50ea52fbde89",
+      "status": "mapped-to-existing-littleo-install-file",
+      "reason": "The exact domain-root URL returned HTTP 404; the same WordPress-relative path and version was available under the Littleo installation prefix."
+    },
+    {
+      "source": "https://demo.casethemes.net/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js?ver=2.0.5",
+      "resolvedFrom": "https://demo.casethemes.net/littleo/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js?ver=2.0.5",
+      "local": "/littleo-js/littleo/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js",
+      "usedBy": [
+        "ratna-gallery.html"
+      ],
+      "bytes": 12198,
+      "sha256": "214674cc77aba35ab3567b88e2739fd08e8e96c61d279559ad61874069683ea0",
+      "status": "mapped-to-existing-littleo-install-file",
+      "reason": "The exact domain-root URL returned HTTP 404; the same WordPress-relative path and version was available under the Littleo installation prefix."
+    },
+    {
+      "source": "https://demo.casethemes.net/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js?ver=4.3.2",
+      "resolvedFrom": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js",
+      "usedBy": [
+        "ratna-gallery.html"
+      ],
+      "bytes": 23186,
+      "sha256": "b988fa9f49a827ea9e370928141eea3bbc6de3bb8ba09be948ae80352c3a906d",
+      "status": "mapped-to-existing-littleo-install-file",
+      "reason": "The exact domain-root URL returned HTTP 404; the same WordPress-relative path and version was available under the Littleo installation prefix."
+    },
+    {
+      "source": "https://demo.casethemes.net/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js?ver=4.3.2",
+      "resolvedFrom": "https://demo.casethemes.net/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js?ver=4.3.2",
+      "local": "/littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js",
+      "usedBy": [
+        "ratna-gallery.html"
+      ],
+      "bytes": 24570,
+      "sha256": "4bafd11c752be817df7d0a1bf792465c6198e5d957700e64fb6263affb784f1f",
+      "status": "mapped-to-existing-littleo-install-file",
+      "reason": "The exact domain-root URL returned HTTP 404; the same WordPress-relative path and version was available under the Littleo installation prefix."
+    },
+    {
+      "source": "https://demo.casethemes.net/wp-includes/js/wp-emoji-release.min.js?ver=7.1.2",
+      "resolvedFrom": "https://demo.casethemes.net/littleo/wp-includes/js/wp-emoji-release.min.js?ver=7.1.2",
+      "local": "/littleo-js/littleo/wp-includes/js/wp-emoji-release.min.js",
+      "usedBy": [
+        "ratna-contact-us.html",
+        "ratna-gallery.html"
+      ],
+      "bytes": 22752,
+      "sha256": "063840b4b3f5869e0f0d078bab8bd29cfb3a59ee85e8e3edbbec35a8fe846fd3",
+      "status": "mapped-to-existing-littleo-install-file",
+      "reason": "The exact domain-root URL returned HTTP 404; the same WordPress-relative path and version was available under the Littleo installation prefix."
+    }
+  ]
+}

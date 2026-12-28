@@ -1,0 +1,26 @@
+Ratna's Kindergarten — V6.1.0 Our Educators page
+
+Baseline: V6.0 FAQ package.
+
+Added:
+- Removed FAQ-only styles from the new page shell and de-duplicated shared theme script URLs.
+- New Our Educators page at /our-educators/ and /ratna-our-educators.html.
+- Reused the V6 shared header and footer; no page-specific duplicate chrome.
+- Connected the existing Our Educators menu item (desktop and sticky/mobile menu) to /our-educators/.
+- Adapted the supplied Littleo Our Team layout into an eight-card educator grid.
+- Added a responsive local grid fallback for desktop, tablet and mobile.
+
+Content handling:
+- Littleo demo staff names and job titles were replaced with numbered educator placeholders.
+- Card descriptions explicitly indicate that educator details are pending confirmation.
+- Demo team-detail links and empty social links were removed.
+
+External dependencies not supplied in the upload:
+- Original Elementor page stylesheet post-1299.css remains referenced from the Littleo demo host.
+- Eight team photos remain referenced from the original Littleo media URLs in the supplied HTML.
+  The URLs could not be fetched from this working environment and have not been verified.
+  If they return 404 in the local browser, upload the eight image files and post-1299.css for local bundling.
+
+Existing Home, Gallery, Contact and FAQ page HTML remains unchanged.
+The shared header was updated only for the Our Educators navigation destination.
+Browser rendering and production build have not been run in this environment.

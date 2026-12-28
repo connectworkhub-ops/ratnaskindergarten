@@ -1,0 +1,243 @@
+{
+  "release": "V6.7.0 \u2013 Safe Dependency Pruning",
+  "baseline": "V6.6.0 \u2013 JavaScript Localised (user visually accepted)",
+  "principle": "Removed only commerce scripts with no actual product/cart/compare/wishlist controls, two background widget scripts where no corresponding page elements exist, countdown script with no widget instance, unused jQuery UI sortable/mouse scripts used by the removed comparison feature, and verified duplicate common-library tags. All remaining vendor scripts retain their order.",
+  "page_stats": {
+    "ratna-homepage.html": {
+      "script_src_count": 42,
+      "littleo_local_script_count": 41,
+      "commerce_script_refs": 0,
+      "countdown_refs": 0,
+      "background_chunk_refs": 0
+    },
+    "ratna-contact-us.html": {
+      "script_src_count": 33,
+      "littleo_local_script_count": 32,
+      "commerce_script_refs": 0,
+      "countdown_refs": 0,
+      "background_chunk_refs": 0
+    },
+    "ratna-faq.html": {
+      "script_src_count": 29,
+      "littleo_local_script_count": 28,
+      "commerce_script_refs": 0,
+      "countdown_refs": 0,
+      "background_chunk_refs": 0
+    },
+    "ratna-gallery.html": {
+      "script_src_count": 6,
+      "littleo_local_script_count": 4,
+      "commerce_script_refs": 0,
+      "countdown_refs": 0,
+      "background_chunk_refs": 0
+    },
+    "ratna-our-educators.html": {
+      "script_src_count": 31,
+      "littleo_local_script_count": 30,
+      "commerce_script_refs": 0,
+      "countdown_refs": 0,
+      "background_chunk_refs": 0
+    },
+    "ratna-parent-feedback.html": {
+      "script_src_count": 31,
+      "littleo_local_script_count": 30,
+      "commerce_script_refs": 0,
+      "countdown_refs": 0,
+      "background_chunk_refs": 0
+    }
+  },
+  "feature_counts": {
+    "ratna-homepage.html": {
+      "product_cards": 0,
+      "add_to_cart_controls": 0,
+      "compare_controls": 0,
+      "wishlist_controls": 0,
+      "contact_forms": 1,
+      "accordion_widgets": 2,
+      "carousel_widgets": 1,
+      "grid_widgets": 7
+    },
+    "ratna-contact-us.html": {
+      "product_cards": 0,
+      "add_to_cart_controls": 0,
+      "compare_controls": 0,
+      "wishlist_controls": 0,
+      "contact_forms": 1,
+      "accordion_widgets": 0,
+      "carousel_widgets": 0,
+      "grid_widgets": 0
+    },
+    "ratna-faq.html": {
+      "product_cards": 0,
+      "add_to_cart_controls": 0,
+      "compare_controls": 0,
+      "wishlist_controls": 0,
+      "contact_forms": 0,
+      "accordion_widgets": 2,
+      "carousel_widgets": 0,
+      "grid_widgets": 0
+    },
+    "ratna-gallery.html": {
+      "product_cards": 0,
+      "add_to_cart_controls": 0,
+      "compare_controls": 0,
+      "wishlist_controls": 0,
+      "contact_forms": 0,
+      "accordion_widgets": 0,
+      "carousel_widgets": 0,
+      "grid_widgets": 0
+    },
+    "ratna-our-educators.html": {
+      "product_cards": 0,
+      "add_to_cart_controls": 0,
+      "compare_controls": 0,
+      "wishlist_controls": 0,
+      "contact_forms": 0,
+      "accordion_widgets": 0,
+      "carousel_widgets": 0,
+      "grid_widgets": 1
+    },
+    "ratna-parent-feedback.html": {
+      "product_cards": 0,
+      "add_to_cart_controls": 0,
+      "compare_controls": 0,
+      "wishlist_controls": 0,
+      "contact_forms": 0,
+      "accordion_widgets": 0,
+      "carousel_widgets": 1,
+      "grid_widgets": 0
+    }
+  },
+  "removed_script_files": [
+    "public/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+    "public/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+    "public/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+    "public/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+    "public/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+    "public/littleo-js/littleo/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+    "public/littleo-js/littleo/wp-content/themes/littleo/woocommerce/js/woocommerce.js",
+    "public/littleo-js/littleo/wp-content/plugins/woo-smart-compare/assets/js/frontend.js",
+    "public/littleo-js/littleo/wp-content/plugins/woo-smart-compare/assets/libs/perfect-scrollbar/js/perfect-scrollbar.jquery.min.js",
+    "public/littleo-js/littleo/wp-content/plugins/woo-smart-compare/assets/libs/print/jQuery.print.js",
+    "public/littleo-js/littleo/wp-content/plugins/woo-smart-compare/assets/libs/table-head-fixer/table-head-fixer.js",
+    "public/littleo-js/littleo/wp-content/plugins/woo-smart-wishlist/assets/js/frontend.js",
+    "public/littleo-js/littleo/wp-includes/js/jquery/ui/mouse.min.js",
+    "public/littleo-js/littleo/wp-includes/js/jquery/ui/sortable.min.js",
+    "public/littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js",
+    "public/littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js",
+    "public/littleo-js/littleo/wp-content/themes/littleo/elements/widgets/js/pxl-countdown.js"
+  ],
+  "removed_script_files_count": 17,
+  "removed_by_page": {
+    "ratna-homepage.html": [
+      "removed script: wc-jquery-blockui-js",
+      "removed script: wc-add-to-cart-js-extra",
+      "removed script: wc-add-to-cart-js",
+      "removed script: wc-js-cookie-js",
+      "removed script: woocommerce-js-extra",
+      "removed script: woocommerce-js",
+      "removed script: /littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js",
+      "removed script: /littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js",
+      "removed script: littleo-countdown-js",
+      "removed script: print-js",
+      "removed script: table-head-fixer-js",
+      "removed script: perfect-scrollbar-js",
+      "removed script: jquery-ui-mouse-js",
+      "removed script: jquery-ui-sortable-js",
+      "removed script: woosc-frontend-js-extra",
+      "removed script: woosc-frontend-js",
+      "removed script: woosw-frontend-js-extra",
+      "removed script: woosw-frontend-js",
+      "removed script: pxl-woocommerce-js",
+      "removed script: sourcebuster-js-js",
+      "removed script: wc-order-attribution-js-extra",
+      "removed script: wc-order-attribution-js"
+    ],
+    "ratna-contact-us.html": [
+      "removed script: wc-jquery-blockui-js",
+      "removed script: wc-add-to-cart-js-extra",
+      "removed script: wc-add-to-cart-js",
+      "removed script: wc-js-cookie-js",
+      "removed script: woocommerce-js-extra",
+      "removed script: woocommerce-js",
+      "removed script: /littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js",
+      "removed script: /littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js",
+      "removed script: littleo-countdown-js",
+      "removed script: print-js",
+      "removed script: table-head-fixer-js",
+      "removed script: perfect-scrollbar-js",
+      "removed script: jquery-ui-mouse-js",
+      "removed script: jquery-ui-sortable-js",
+      "removed script: woosc-frontend-js-extra",
+      "removed script: woosc-frontend-js",
+      "removed script: woosw-frontend-js-extra",
+      "removed script: woosw-frontend-js",
+      "removed script: pxl-woocommerce-js",
+      "removed script: sourcebuster-js-js",
+      "removed script: wc-order-attribution-js-extra",
+      "removed script: wc-order-attribution-js"
+    ],
+    "ratna-faq.html": [
+      "removed duplicate script: /littleo-js/littleo/wp-includes/js/jquery/jquery.min.js",
+      "removed duplicate script: /littleo-js/littleo/wp-includes/js/jquery/jquery-migrate.min.js",
+      "removed duplicate script: /littleo-js/littleo/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js"
+    ],
+    "ratna-gallery.html": [
+      "removed script: wc-add-to-cart-js-extra",
+      "removed script: /littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js",
+      "removed script: /littleo-js/littleo/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js"
+    ],
+    "ratna-our-educators.html": [],
+    "ratna-parent-feedback.html": [
+      "removed duplicate script: /littleo-js/littleo/wp-includes/js/jquery/jquery.min.js",
+      "removed duplicate script: /littleo-js/littleo/wp-includes/js/jquery/jquery-migrate.min.js",
+      "removed duplicate script: /littleo-js/littleo/wp-content/plugins/case-addons/assets/js/libs/waypoints.min.js"
+    ]
+  },
+  "remaining_script_reference_count": 172,
+  "remaining_unique_script_sources": 43,
+  "remaining_demo_hosted_script_sources": 0,
+  "missing_local_script_files": [],
+  "duplicate_script_src_refs": {},
+  "kept_intentionally": [
+    "Contact Form 7 scripts (forms present on Home and Contact)",
+    "Elementor core/runtime/frontend scripts (widgets present)",
+    "Case Addons and Isotope (filterable grids/widgets)",
+    "Swiper and carousel scripts (Home and Parent Feedback)",
+    "Littleo theme animation/scroll scripts (visible effects)",
+    "jQuery, jQuery Migrate, jQuery UI core, WordPress hooks/i18n and emoji support"
+  ],
+  "deferred_for_separate_review": [
+    "Woo Smart Compare/Wishlist CSS, fonts, images and the dormant popup HTML remain local because the Contact page still contains their hidden generated markup; remove these together in a separate HTML/CSS cleanup after visual review.",
+    "Legacy Shop/Cart/Wishlist labels remain in the shared mobile header as placeholder menu content and should be handled as a separate navigation-content correction.",
+    "Contact Form 7 form action/backend endpoints still require a proper Ratna form backend before launch."
+  ],
+  "removed_woocommerce_stylesheet_references": [
+    "woocommerce-layout-css",
+    "woocommerce-smallscreen-css",
+    "woocommerce-general-css",
+    "woocommerce-inline-inline-css",
+    "woocommerce-layout-css",
+    "woocommerce-smallscreen-css",
+    "woocommerce-general-css",
+    "woocommerce-inline-inline-css"
+  ],
+  "removed_woocommerce_vendor_files": [
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.ttf",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff2",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/css/woocommerce.css",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/loader.svg",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/mastercard.svg",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/diners.svg",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/jcb.svg",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/amex.svg",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/maestro.svg",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/visa.svg",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/discover.svg",
+    "public/littleo-vendor/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/laser.svg"
+  ],
+  "removed_woocommerce_vendor_file_count": 15
+}

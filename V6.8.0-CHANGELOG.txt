@@ -1,0 +1,28 @@
+Ratna's Kindergarten — V6.8.0 WordPress & Demo Cleanup
+Baseline: user-accepted V6.7.0 Safe Dependency Pruning
+
+Completed
+- Rebuilt the mobile navigation from the existing Ratna desktop navigation. The mobile drawer now uses the same Home, Programs, Our School and Contact hierarchy and their existing submenu destinations.
+- Removed the obsolete Littleo mobile drawer entries for alternate Home pages, Services, generic Pages, Shop, Cart, Wishlist, Checkout, 404, Coming Soon and Blog.
+- Corrected shared header/footer links that pointed to a missing #contact section so they open the existing Contact Us page.
+- Removed WordPress discovery metadata from all six production pages: RSS/comments feeds, oEmbed, REST API discovery, page JSON discovery, XML-RPC/RSD, WordPress shortlinks and generator meta tags. Canonical page links and descriptions were retained where valid.
+- Removed WordPress speculationrules prefetch blocks that targeted the Littleo demo path.
+- Removed the homepage canonical URL that incorrectly identified the Littleo demo as Ratna's canonical page; a production-domain canonical will be set when the final Ratna domain is confirmed.
+- Removed the homepage blog-grid next-page URL that pointed to Littleo's /page/2/ endpoint. The three visible learning-story cards remain static.
+- Removed dormant Woo Smart Compare/Wishlist popup/settings/share/bar markup and the WooCommerce live-region node from Contact Us.
+- Removed Woo Smart Compare/Wishlist CSS links and inline styles from the pages, plus orphaned hint/perfect-scrollbar plugin stylesheets.
+- Removed the now-unused Woo Smart Compare/Wishlist vendor asset folders and plugin-only hint/perfect-scrollbar CSS copies.
+- Removed Gallery-only CSS hide selectors for the deleted Woo/Commerce widgets while retaining its mobile-search and popup visibility overrides.
+- Updated project package and lockfile version to 6.8.0.
+
+Preserved
+- Desktop navigation wording and structure; mobile navigation now mirrors it.
+- Existing page content, layout sections, CSS unrelated to the removed plugin, forms, Elementor/Case Addons runtime, carousels, accordions, filterable grids, animations, shared header/footer structure, logos, gallery photos and local media.
+- Contact page's separate Littleo theme search popup template because it is targeted by the shared header search control; it is not Woo Smart markup.
+- WordPress/Elementor/Contact Form 7 runtime configuration that may still be required for existing page interactions. These remaining backend references are documented as unresolved, not represented as independent.
+
+Not performed
+- No production Next.js build or browser/mobile visual regression test was run in this workspace.
+- No form backend migration was performed; Contact Form 7 configuration still points at the demo WordPress REST API.
+- No Google Fonts self-hosting or Font Awesome Pro licensing change was made.
+- No broad removal of WooCommerce selectors from the global Littleo theme stylesheet; these are inert without commerce markup and pruning them from the large theme stylesheet requires a dedicated CSS regression pass.

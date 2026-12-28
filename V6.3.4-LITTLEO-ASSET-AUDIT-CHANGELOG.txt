@@ -1,0 +1,6 @@
+V6.3.4 LITTLEO DEPENDENCY AUDIT TOOLKIT
+
+Audit only: no page HTML/CSS/JS, routes, shared header/footer, or layouts were modified.
+Identified 83 unique Littleo-hosted image/media URLs in current public HTML/CSS/JS.
+Included a machine-readable media manifest and a Windows Node.js downloader that localizes successfully downloaded assets and rewrites only successful references.
+The runtime used to prepare this package could not resolve demo.casethemes.net for binary downloads; run the included downloader locally with internet access.
