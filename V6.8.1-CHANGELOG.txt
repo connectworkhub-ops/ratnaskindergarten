@@ -1,8 +1,0 @@
-Ratna's Kindergarten — V6.8.1 mobile navigation correction
-
-- Corrected mobile hamburger click handling for asynchronously injected shared header.
-- Moved menu interaction to a document-level capture-phase delegated handler so it works after the shared header is inserted and cannot conflict with the original Littleo ready-time handlers.
-- Added robust submenu toggle handling, ARIA expanded states, Escape handling, and menu close behaviour.
-- Corrected mobile header/menu stacking and touch hit targets so page artwork cannot cover the hamburger.
-- Kept the single shared header and footer architecture for all six pages.
-- No production build or deployment performed.

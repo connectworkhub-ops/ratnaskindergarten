@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">A cheerful honeybee flying</title>
+  <desc id="desc">A friendly yellow and black honeybee with pale blue wings, following a sage-green dotted flight trail.</desc>
+  <path d="M12 151 C49 123 82 175 126 151 C153 137 178 126 176 104 C174 83 148 82 136 101 C121 124 143 148 172 145 C207 142 221 113 242 92 C260 75 278 65 300 62" stroke="#879A45" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="10 13"/>
+  <g transform="translate(286 18) rotate(-8 65 58)">
+    <ellipse cx="51" cy="22" rx="24" ry="18" transform="rotate(-31 51 22)" fill="#D9F0F2" stroke="#8DBFC5" stroke-width="3"/>
+    <ellipse cx="83" cy="18" rx="22" ry="17" transform="rotate(20 83 18)" fill="#E7F5F5" stroke="#8DBFC5" stroke-width="3"/>
+    <path d="M76 38 C81 23 88 12 98 5" stroke="#30333A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M104 39 C112 24 124 18 137 15" stroke="#30333A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="100" cy="4" r="5" fill="#F3C744"/>
+    <circle cx="140" cy="14" r="5" fill="#F3C744"/>
+    <ellipse cx="70" cy="83" rx="65" ry="43" fill="#F8C928" stroke="#30333A" stroke-width="4"/>
+    <path d="M28 45 C13 58 5 78 8 96 C10 111 18 120 30 124 C19 98 21 68 42 48 Z" fill="#30333A"/>
+    <path d="M63 42 C45 67 43 99 57 124" stroke="#30333A" stroke-width="17" stroke-linecap="round"/>
+    <path d="M103 47 C88 68 87 96 99 117" stroke="#30333A" stroke-width="16" stroke-linecap="round"/>
+    <path d="M50 120 L43 139 M82 124 L77 143 M111 117 L119 133" stroke="#30333A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M91 78 Q98 68 105 78" stroke="#30333A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M124 78 Q131 68 138 78" stroke="#30333A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="95" cy="91" r="5" fill="#30333A"/>
+    <circle cx="132" cy="91" r="5" fill="#30333A"/>
+    <circle cx="86" cy="101" r="7" fill="#F28D86" opacity=".8"/>
+    <circle cx="143" cy="101" r="7" fill="#F28D86" opacity=".8"/>
+    <path d="M108 104 Q119 115 130 103" stroke="#30333A" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M5 82 L-10 77 L-1 94" fill="#30333A"/>
+  </g>
+</svg>

@@ -12,5 +12,3 @@ Thumbs.db
 .env
 .env.*
 !.env.example
-.littleo-media-staging/
-.littleo-css-staging/

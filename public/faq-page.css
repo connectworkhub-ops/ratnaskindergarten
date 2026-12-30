@@ -1,9 +1,0 @@
-/* FAQ page-only guard rules. Original Elementor FAQ design remains in post-1778.css. */
-.page-id-1778 .elementor-1778 .elementor-element-4948651 { box-sizing: border-box; width: 100%; }
-.page-id-1778 .elementor-1778 .elementor-element-520e47c,
-.page-id-1778 .elementor-1778 .elementor-element-1c483c1 { display: none !important; }
-.page-id-1778 .pxl-accordion1.style1 .pxl-accordion--title { cursor: pointer; }
-.page-id-1778 .pxl-accordion1.style1 .pxl-accordion--title:focus-visible { outline: 2px solid #5AA3E5; outline-offset: 4px; }
-@media (max-width: 767px) {
-  .page-id-1778 .elementor-1778 .elementor-element-4948651 { padding-left: 18px; padding-right: 18px; }
-}

@@ -1,63 +1,57 @@
-# Ratna's Kindergarten Website — V6.8.2
+# Ratna's Kindergarten — V6.9.0
 
-A Next.js-based website project for Ratna's Kindergarten, Panvel / Navi Mumbai.
+A Next.js implementation for Ratna's Kindergarten, Panvel, Navi Mumbai.
 
-## Current release
+## Stack
 
-**V6.8.2 — UI/UX corrections, shared footer icon consistency and scroll-progress update.**
+- Next.js 15 App Router
+- React 19
+- Poppins typography (weights 300–800)
+- Lucide React icons
+- Project-owned shared components and CSS
 
-This release includes:
-
-- Shared responsive navigation and common header/footer partials across the six HTML pages.
-- Corrected Home-page CTA destinations and hidden Learn More / subscription elements.
-- Updated Contact Us email address: `connect.workhub@gmail.com`.
-- Semantic page heading hierarchy and improved meaningful image alternative text.
-- Removal of the eight confirmed-unused historical Littleo decorative image URL declarations.
-- Consistent footer social icon font classes across pages.
-- Shared scroll-progress behaviour on Home, Contact Us, Our Educators, Parent Feedback, FAQs and Gallery.
-- Home-page More Learning Stories and Read More CTAs hidden while retaining their surrounding content.
-
-## Project structure
-
-- `public/ratna-homepage.html` — Home page and Admissions section.
-- `public/ratna-our-educators.html` — Our Educators.
-- `public/ratna-parent-feedback.html` — Parent Feedback.
-- `public/ratna-faq.html` — FAQs.
-- `public/ratna-gallery.html` — Gallery.
-- `public/ratna-contact-us.html` — Contact Us.
-- `public/shared/` and `public/shared-layout.js` — shared header/footer and shared page behaviour.
-- `public/ratna-assets/`, `public/images/`, `public/logo/`, `public/illustrations/` — project images and brand assets.
-- `src/app/` — Next.js app routes, layout and global CSS.
-- `tools/` — maintenance, audit and validation scripts.
-
-## Run locally
-
-Requirements: Node.js and npm.
+## Local development
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Then open `http://localhost:3000`. The root route redirects to `/ratna-homepage.html`.
+Open `http://localhost:3000`.
 
-The production build command is available but has not been run for this release in the current working session:
+## Production build
 
 ```bash
 npm run build
+npm run start
 ```
 
-## Deferred work / known limitations
+Vercel settings should use the Next.js framework preset, the repository root as the Root Directory, and automatic/default build, install and output settings. Do not type the word `Default` into a command field or enable overrides with that value.
 
-- Home and Contact Us forms have not yet been connected to a Ratna-owned backend. Submission storage and email delivery are not verified. Backend integration is planned as the first task after UI/UX completion.
-- FAQ answers, educator profile content, parent testimonials and gallery captions remain placeholders / existing copy pending approved school content.
-- Form labels, field validation and accessible error messaging are deferred to the forms phase.
-- Header/footer typography and spacing are deferred to a separate review.
-- Google Fonts and the related typography/performance review remain unchanged.
-- Live browser regression testing and a Next.js production build remain to be completed before deployment.
+## Pages
 
-## Public repository and third-party asset notice
+- `/` — Home
+- `/our-educators` — Our Educators
+- `/parent-feedback` — Parent Feedback
+- `/gallery` — Gallery
+- `/faq` — FAQs
+- `/contact-us` — Contact Us
 
-This project currently includes local assets under `public/littleo-vendor/`, `public/littleo-css/` and `public/littleo-js/`, including Littleo / Elementor-related files and Font Awesome Pro font assets. **Before distributing this repository publicly, confirm that the applicable theme, plugin and font licences permit public redistribution of those files.** If redistribution is not permitted, replace or exclude the affected assets using a licence-compliant approach before publishing.
+## Current scope notes
 
-Do not commit environment files, API credentials, passwords, private keys or other secrets. `.gitignore` excludes `.env` and `.env.*` files by default.
+- The exact approved Ratna's Kindergarten logo assets are retained.
+- Current photos and decorative media are intentionally retained as temporary content. Review `docs/IMAGE-REPLACEMENT-TODO.md` and replace them with free/owned/licensed images before the final release.
+- Educator portraits and profile labels remain placeholders until the school supplies approved names, designations and photographs.
+- Parent feedback cards do not contain invented testimonials. Approved feedback can be added only after permission is obtained.
+- FAQ answers remain temporary placeholder copy pending the school's approved answers.
+- Enquiry forms are UI previews only and do not submit or store data. A form backend / notification service must be connected separately.
+
+## Source and licensing hygiene
+
+This release replaces the previous exported theme pages with original React page components and a project-owned stylesheet. It does not include the previous theme/plugin CSS, JavaScript bundles, WordPress export markup, Elementor assets or Pro icon-font package.
+
+The repository should remain private until the previous public Git history has been addressed. Removing files in a new commit does not remove their copies from earlier commits. Before using a public repository, publish this clean release to a new repository or arrange a proper history cleanup, and confirm licences for any retained photographs/artwork.
+
+## V6.9.0 source validation
+
+The release's source audit passes for the known Littleo, Elementor, Case Addons, WordPress and Font Awesome Pro markers. JavaScript/JSX syntax and the main stylesheet were parsed successfully, and all literal local image/font asset paths in the app source were checked. A production `next build` has not yet been completed in the preparation environment because the npm package cache was incomplete and network access was unavailable; run the build locally or let Vercel install dependencies before merging this release.

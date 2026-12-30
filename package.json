@@ -1,11 +1,12 @@
 {
   "name": "ratnas-kindergarten",
-  "version": "6.8.2",
+  "version": "6.9.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "audit:clean": "node tools/audit-clean-release.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",
@@ -17,5 +18,8 @@
     "next": {
       "postcss": "8.5.32"
     }
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }

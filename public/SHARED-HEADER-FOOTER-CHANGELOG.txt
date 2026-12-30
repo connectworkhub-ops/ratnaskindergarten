@@ -1,7 +1,0 @@
-V5.2 — Shared Header & Footer Architecture
-- Extracted the approved homepage header into public/shared/header.html.
-- Extracted the approved homepage footer into public/shared/footer.html.
-- Added public/shared-layout.js to load the shared partials.
-- Replaced duplicated header/footer markup on homepage, Gallery, and Contact Us pages with shared slots.
-- Homepage section links now resolve back to the homepage from inner pages.
-- No homepage body sections or Gallery content were intentionally redesigned.

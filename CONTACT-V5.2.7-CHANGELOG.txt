@@ -1,8 +1,0 @@
-Ratna's Kindergarten — V5.2.7
-Contact page: restore the original Littleo script dependencies required by the native sticky header.
-
-Only public/ratna-contact-us.html was changed. Its root-relative /wp-content/ and /wp-includes/ script src paths now use the same https://demo.casethemes.net/littleo/ dependency URLs used by the approved homepage. This restores the original theme.js / Elementor / jQuery stack instead of adding a second custom sticky implementation.
-
-No CSS, page content, shared header/footer partials, homepage, or Gallery files were changed.
-
-Runtime note: these scripts are loaded from the Littleo demo host, matching the current Home page. A browser test is still required to confirm the sticky behaviour on the user's local setup.
