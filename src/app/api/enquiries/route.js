@@ -33,8 +33,9 @@ export async function POST(request) {
     return jsonError("A JSON request body is required.", 415);
   }
 
-  const declaredLength = Number(request.headers.get("content-length") || 0);
-  if (declaredLength > MAX_BODY_BYTES) {
+  const contentLengthHeader = request.headers.get("content-length");
+  const declaredLength = contentLengthHeader ? Number(contentLengthHeader) : 0;
+  if (!Number.isFinite(declaredLength) || declaredLength < 0 || declaredLength > MAX_BODY_BYTES) {
     return jsonError("The enquiry is too large.", 413);
   }
 
