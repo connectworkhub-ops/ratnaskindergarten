@@ -1534,3 +1534,34 @@ p,
 @media (prefers-reduced-motion: reduce) {
   .contact-detail-card .detail-map-link { transition: none; }
 }
+
+/* Secure enquiry form states and verification feedback. */
+.form-verification {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-height: 78px;
+  margin-top: 16px;
+}
+.form-verification-message {
+  margin: 7px 0 0;
+  color: #8d5c28;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.form-submit:disabled {
+  cursor: not-allowed;
+  opacity: .58;
+  transform: none;
+}
+.form-notice-success {
+  background: #eaf7ef;
+  color: #245d3b;
+  border: 1px solid #c8e8d3;
+}
+.form-notice-error {
+  background: #fff0ed;
+  color: #8c3329;
+  border: 1px solid #f3d0c9;
+}
