@@ -1,5 +1,3 @@
-import { serve } from "https://deno.land/std@0.224.0/http/server.ts";
-
 const TURNSTILE_VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 const MAX_BODY_BYTES = 8 * 1024;
 const PROGRAMMES = new Set(["Playgroup", "Nursery", "Junior KG", "Senior KG"]);
@@ -33,19 +31,20 @@ function cleanText(value: unknown, maxLength: number): string {
     .slice(0, maxLength);
 }
 
-function getDatabaseKey() {
+function getDatabaseCredentials() {
   const secretKeysRaw = Deno.env.get("SUPABASE_SECRET_KEYS");
   if (secretKeysRaw) {
     try {
       const secretKeys = JSON.parse(secretKeysRaw);
       if (secretKeys && typeof secretKeys.default === "string") {
-        return secretKeys.default;
+        return { key: secretKeys.default, modern: true };
       }
     } catch {
       // Fall through to the legacy service-role key if configured.
     }
   }
-  return Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
+  const legacyKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
+  return legacyKey ? { key: legacyKey, modern: false } : null;
 }
 
 async function verifyTurnstile(token: string) {
@@ -77,7 +76,7 @@ async function verifyTurnstile(token: string) {
   return { ok: valid, serviceError: false };
 }
 
-serve(async (request) => {
+Deno.serve(async (request) => {
   if (request.method !== "POST") {
     return json({ ok: false, error: "Method not allowed." }, 405);
   }
@@ -108,12 +107,16 @@ serve(async (request) => {
     return json({ ok: false, error: "Request too large." }, 413);
   }
 
-  let body: Record<string, unknown>;
+  let parsedBody: unknown;
   try {
-    body = JSON.parse(rawBody);
+    parsedBody = JSON.parse(rawBody);
   } catch {
     return json({ ok: false, error: "Invalid request." }, 400);
   }
+  if (!parsedBody || typeof parsedBody !== "object" || Array.isArray(parsedBody)) {
+    return json({ ok: false, error: "Invalid request." }, 400);
+  }
+  const body = parsedBody as Record<string, unknown>;
 
   const enquiryType = body.enquiryType;
   if (enquiryType !== "admission" && enquiryType !== "contact") {
@@ -162,8 +165,8 @@ serve(async (request) => {
   }
 
   const supabaseUrl = Deno.env.get("SUPABASE_URL") || "";
-  const databaseKey = getDatabaseKey();
-  if (!supabaseUrl || !databaseKey) {
+  const databaseCredentials = getDatabaseCredentials();
+  if (!supabaseUrl || !databaseCredentials) {
     return json({ ok: false, error: "The enquiry database is not configured." }, 503);
   }
 
@@ -182,8 +185,8 @@ serve(async (request) => {
     const insertResponse = await fetch(new URL("/rest/v1/enquiries", supabaseUrl), {
       method: "POST",
       headers: {
-        apikey: databaseKey,
-        authorization: `Bearer ${databaseKey}`,
+        apikey: databaseCredentials.key,
+        ...(databaseCredentials.modern ? {} : { authorization: `Bearer ${databaseCredentials.key}` }),
         "content-type": "application/json",
         prefer: "return=minimal",
       },
