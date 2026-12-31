@@ -1,0 +1,4 @@
+project_id = "ratnas-kindergarten"
+
+[functions.submit-enquiry]
+verify_jwt = false
