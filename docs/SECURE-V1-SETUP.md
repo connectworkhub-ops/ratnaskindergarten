@@ -72,7 +72,7 @@ Set the Supabase function secrets in the Supabase Dashboard (Edge Functions → 
 supabase secrets set TURNSTILE_SECRET_KEY=<turnstile-secret-key> TURNSTILE_ALLOWED_HOSTNAMES=<host1,host2> ENQUIRY_PROXY_SECRET=<generated-random-secret>
 ```
 
-Supabase provides `SUPABASE_URL` and its secret API-key environment variable to Edge Functions. This function reads the current `SUPABASE_SECRET_KEYS` dictionary's `default` key, with a fallback to the legacy `SUPABASE_SERVICE_ROLE_KEY`. Never expose either key to browser code.
+Supabase provides `SUPABASE_URL` and its secret API-key environment variable to Edge Functions. This function reads the current `SUPABASE_SECRET_KEYS` dictionary's `default` key, with a fallback to the legacy `SUPABASE_SERVICE_ROLE_KEY`. With the newer `sb_secret_...` key, it sends the key in the `apikey` header only; the legacy JWT service-role key is also sent as a Bearer token. Never expose either key to browser code.
 
 ## 4. Next.js environment variables
 
@@ -89,11 +89,11 @@ Only the site key is public. All other values are server-side settings.
 
 Before production launch:
 
-- Proxy the website hostname through Cloudflare.
-- Add a rate-limit rule for `POST /api/enquiries`; start conservatively, observe real traffic and adjust to avoid blocking legitimate families.
-- Enable the appropriate managed WAF and bot protections for the zone.
-- Review Cloudflare security events after test submissions.
+- Apply route-specific rate limiting to `POST /api/enquiries` at the active edge provider. If the production hostname is proxied through Cloudflare, configure a Cloudflare rate-limit rule for this path. If the site is hosted on Vercel, configure a Vercel Firewall rate-limit rule for this path instead; check the project's current plan and usage pricing before publishing a paid rule.
+- Enable the appropriate managed WAF and bot protections at the chosen edge provider.
+- Review security/firewall events after test submissions.
 - Keep the exact hostnames consistent between Turnstile, the Next.js origin allowlist, and the deployed site.
+- Do not assume Cloudflare is in the request path merely because Turnstile is being used; Turnstile works independently of Cloudflare proxying.
 
 The application route already rejects missing/unapproved Origin headers, cross-site Fetch Metadata requests, non-JSON bodies and request bodies over 8 KB. Cloudflare rate limiting remains necessary because serverless in-memory limits are not reliable across instances.
 
@@ -132,4 +132,6 @@ Do not announce the forms as live until all production secrets, the domain allow
 - Confirm the final production domain and hosting provider.
 - Add the production domain to the Cloudflare zone, Turnstile widget and exact origin allowlist.
 - Confirm the school's privacy notice, consent wording and enquiry retention period before launch.
-- Review and apply the latest supported Next.js 15 security patch, regenerate `package-lock.json`, then run a clean production build.
+- Upgrade the Next.js 15 dependency to at least `15.5.31` before deploying this branch. The V6.9.0 lockfile currently resolves `15.5.29`, which predates the December 15, 2026 security release.
+- Run `npm install next@15.5.31` in the project root, review the resulting changes to both `package.json` and `package-lock.json`, then commit both files together.
+- Run `npm ci` and `npm run build` after the lockfile is synchronized.
