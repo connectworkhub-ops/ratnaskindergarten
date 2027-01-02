@@ -8,7 +8,7 @@ This branch is an isolated security implementation based on V6.9.0. It does not 
 - No parent-feedback submissions, document uploads, parent accounts, or public enquiry-reading interface.
 - The public browser sends form data only to the same-origin Next.js endpoint.
 - The Next.js endpoint proxies to the Supabase Edge Function using a server-only shared secret.
-- The Edge Function validates Cloudflare Turnstile server-side, then inserts a minimal record into Supabase.
+- The Edge Function verifies the configured CAPTCHA provider server-side, then inserts a minimal record into Supabase.
 - Public and authenticated application roles have no access to the enquiry table.
 
 ## Request flow
@@ -21,20 +21,57 @@ Next.js API route
    │  server-only x-enquiry-proxy-secret
    ▼
 Supabase Edge Function: submit-enquiry
-   │  Cloudflare Siteverify (token, action, hostname)
+   │  Provider-specific CAPTCHA verification
+   │  (currently Turnstile Siteverify)
    ▼
 Supabase Postgres: public.enquiries
 ```
 
-The Turnstile token is single-use and short-lived. It is not stored. Child names and enquiry details are submitted only after successful Siteverify validation.
+The CAPTCHA token is short-lived and single-use. It is never stored. Child names and enquiry details are submitted only after successful server-side verification by the configured provider.
 
-## 1. Cloudflare Turnstile
+## 1. CAPTCHA provider configuration
+
+This application uses a provider-independent CAPTCHA interface.
+
+The currently implemented provider is Cloudflare Turnstile.
+Google reCAPTCHA is a planned alternative and is not yet implemented.
+
+### Current provider: Cloudflare Turnstile
 
 1. In Cloudflare, create a managed Turnstile widget for the website.
-2. Add the exact production hostnames to the widget allowlist (for example, the apex hostname and `www` hostname when both are used).
-3. Keep the Site Key for the browser and the Secret Key for the Supabase Edge Function only.
+2. Add the exact production hostnames to the widget allowlist.
+3. Keep the Site Key for the browser and the Secret Key exclusively in Supabase Edge Function secrets.
 4. The widget action used by this implementation is `submit_enquiry`.
-5. Configure a separate development widget/site key for localhost testing. Do not use production secrets in local development.
+5. Configure a separate development widget/site key for localhost testing.
+6. Do not use production secrets in local development.
+
+### Provider configuration
+
+The browser-side provider is selected using:
+
+`NEXT_PUBLIC_CAPTCHA_PROVIDER=turnstile`
+
+The server-side provider is selected using the Supabase Edge Function secret:
+
+`CAPTCHA_PROVIDER=turnstile`
+
+Both settings must match.
+
+The Edge Function independently selects and verifies the configured provider. The browser cannot choose or override the server-side provider.
+
+The current supported provider is `turnstile`. Unsupported provider values fail closed.
+
+### Common token handling
+
+The browser sends the CAPTCHA response using the generic `captchaToken` field.
+
+The Supabase Edge Function verifies that token using the configured provider. The token is never stored in the enquiry database.
+
+### Future Google reCAPTCHA support
+
+Google reCAPTCHA can be introduced as another provider adapter without changing the enquiry form, Next.js API route, database schema or enquiry processing flow.
+
+Google reCAPTCHA must not be selected in production until its frontend widget, server-side verification, environment settings, CSP requirements and security tests have been implemented and validated.
 
 ## 2. Supabase project setup
 
@@ -69,7 +106,7 @@ Use the same generated value for the Supabase Edge Function secret `ENQUIRY_PROX
 Set the Supabase function secrets in the Supabase Dashboard (Edge Functions → Secrets) or with the CLI:
 
 ```powershell
-supabase secrets set TURNSTILE_SECRET_KEY=<turnstile-secret-key> TURNSTILE_ALLOWED_HOSTNAMES=<host1,host2> ENQUIRY_PROXY_SECRET=<generated-random-secret>
+supabase secrets set CAPTCHA_PROVIDER=turnstile TURNSTILE_SECRET_KEY=<turnstile-secret-key> CAPTCHA_ALLOWED_HOSTNAMES=<host1,host2> ENQUIRY_PROXY_SECRET=<generated-random-secret>
 ```
 
 Supabase provides `SUPABASE_URL` and its secret API-key environment variable to Edge Functions. This function reads the current `SUPABASE_SECRET_KEYS` dictionary's `default` key, with a fallback to the legacy `SUPABASE_SERVICE_ROLE_KEY`. With the newer `sb_secret_...` key, it sends the key in the `apikey` header only; the legacy JWT service-role key is also sent as a Bearer token. Never expose either key to browser code.
@@ -80,10 +117,20 @@ Copy `.env.example` to `.env.local` and set:
 
 - `SUPABASE_FUNCTION_URL`: the deployed `submit-enquiry` function URL.
 - `ENQUIRY_PROXY_SECRET`: the same random proxy secret configured in Supabase.
-- `ENQUIRY_ALLOWED_ORIGINS`: exact origins including protocol, comma-separated (for example `https://example.edu,https://www.example.edu`). Include `http://localhost:3000` only in local development.
+- `ENQUIRY_ALLOWED_ORIGINS`: exact origins including protocol, comma-separated.
+- `NEXT_PUBLIC_CAPTCHA_PROVIDER`: the browser CAPTCHA provider. Currently use `turnstile`.
 - `NEXT_PUBLIC_TURNSTILE_SITE_KEY`: the public Turnstile Site Key.
 
-Only the site key is public. All other values are server-side settings.
+The browser provider must match the `CAPTCHA_PROVIDER` setting in Supabase.
+
+The following settings must remain exclusively in Supabase Edge Function secrets:
+
+- `CAPTCHA_PROVIDER`
+- `TURNSTILE_SECRET_KEY`
+- `CAPTCHA_ALLOWED_HOSTNAMES`
+- `ENQUIRY_PROXY_SECRET`
+
+Never expose server-side secrets through `NEXT_PUBLIC_` variables or commit real credentials.
 
 ## 5. Cloudflare edge protection
 

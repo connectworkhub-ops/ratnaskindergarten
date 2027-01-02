@@ -2,7 +2,7 @@
 
 import { useCallback, useState } from "react";
 import { ArrowRight, Info } from "lucide-react";
-import TurnstileWidget from "./TurnstileWidget";
+import CaptchaWidget from "./CaptchaWidget";
 
 export default function EnquiryForm({ compact = false, contact = false }) {
   const [captchaToken, setCaptchaToken] = useState("");
@@ -26,7 +26,7 @@ export default function EnquiryForm({ compact = false, contact = false }) {
     const form = event.currentTarget;
     const payload = Object.fromEntries(new FormData(form).entries());
     payload.enquiryType = contact ? "contact" : "admission";
-    payload.turnstileToken = captchaToken;
+    payload.captchaToken = captchaToken;
 
     setSubmitting(true);
     setStatus({ type: "loading", message: "Sending your enquiry…" });
@@ -141,7 +141,11 @@ export default function EnquiryForm({ compact = false, contact = false }) {
         )}
       </div>
 
-      <TurnstileWidget key={captchaResetKey} onToken={handleCaptchaToken} resetKey={captchaResetKey} />
+      <CaptchaWidget
+		  key={captchaResetKey}
+		  onToken={handleCaptchaToken}
+		  resetKey={captchaResetKey}
+		/>
 
       <button className="button form-submit" type="submit" disabled={!captchaToken || submitting}>
         {submitting ? "Submitting…" : contact ? "Send Enquiry" : "Request Admission"}

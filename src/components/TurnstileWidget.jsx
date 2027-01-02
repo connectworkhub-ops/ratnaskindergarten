@@ -33,6 +33,10 @@ export default function TurnstileWidget({ onToken, resetKey = 0 }) {
         "expired-callback": () => {
           onToken("");
           setError("Verification expired. Please complete it again.");
+
+          if (widgetIdRef.current !== null && window.turnstile) {
+            window.turnstile.reset(widgetIdRef.current);
+          }
         },
         "error-callback": () => {
           onToken("");

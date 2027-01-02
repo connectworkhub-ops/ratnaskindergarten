@@ -24,8 +24,10 @@ function constantTimeEqual(left: string, right: string) {
 
 function cleanText(value: unknown, maxLength: number): string {
   if (typeof value !== "string") return "";
+
   return value
     .normalize("NFKC")
+    // deno-lint-ignore no-control-regex
     .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "")
     .trim()
     .slice(0, maxLength);
@@ -47,33 +49,90 @@ function getDatabaseCredentials() {
   return legacyKey ? { key: legacyKey, modern: false } : null;
 }
 
-async function verifyTurnstile(token: string) {
-  const secret = Deno.env.get("TURNSTILE_SECRET_KEY") || "";
-  const hostnames = (Deno.env.get("TURNSTILE_ALLOWED_HOSTNAMES") || "")
+type CaptchaVerificationResult = {
+  ok: boolean;
+  configurationError: boolean;
+  serviceError: boolean;
+};
+
+function getAllowedCaptchaHostnames() {
+  return (Deno.env.get("CAPTCHA_ALLOWED_HOSTNAMES") || "")
     .split(",")
     .map((value) => value.trim().toLowerCase())
     .filter(Boolean);
+}
+
+async function verifyTurnstile(
+  token: string
+): Promise<CaptchaVerificationResult> {
+  const secret = Deno.env.get("TURNSTILE_SECRET_KEY") || "";
+  const hostnames = getAllowedCaptchaHostnames();
 
   if (!secret || hostnames.length === 0) {
-    return { ok: false, configurationError: true };
+    return {
+      ok: false,
+      configurationError: true,
+      serviceError: false,
+    };
   }
 
   const response = await fetch(TURNSTILE_VERIFY_URL, {
     method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ secret, response: token }),
+    headers: {
+      "content-type": "application/x-www-form-urlencoded",
+    },
+    body: new URLSearchParams({
+      secret,
+      response: token,
+    }).toString(),
     signal: AbortSignal.timeout(8000),
   });
 
-  if (!response.ok) return { ok: false, serviceError: true };
+  if (!response.ok) {
+    return {
+      ok: false,
+      configurationError: false,
+      serviceError: true,
+    };
+  }
 
   const result = await response.json();
-  const hostname = typeof result.hostname === "string" ? result.hostname.toLowerCase() : "";
-  const valid = result.success === true
-    && result.action === "submit_enquiry"
-    && hostnames.includes(hostname);
 
-  return { ok: valid, serviceError: false };
+  const hostname =
+    typeof result.hostname === "string"
+      ? result.hostname.toLowerCase()
+      : "";
+
+  const valid =
+    result.success === true &&
+    result.action === "submit_enquiry" &&
+    hostnames.includes(hostname);
+
+  return {
+    ok: valid,
+    configurationError: false,
+    serviceError: false,
+  };
+}
+
+function verifyCaptcha(
+  token: string
+): Promise<CaptchaVerificationResult> {
+  const provider = (
+    Deno.env.get("CAPTCHA_PROVIDER") || "turnstile"
+  ).trim().toLowerCase();
+
+  switch (provider) {
+    case "turnstile":
+      return verifyTurnstile(token);
+
+    default:
+      return Promise.resolve({
+        ok: false,
+        configurationError: true,
+        serviceError: false,
+      });
+  }
 }
 
 Deno.serve(async (request) => {
@@ -131,7 +190,7 @@ Deno.serve(async (request) => {
   const programme = cleanText(body.programme, 30);
   const childAge = cleanText(body.childAge, 20);
   const message = cleanText(body.message, 2000);
-  const turnstileToken = cleanText(body.turnstileToken, 2048);
+  const captchaToken = cleanText(body.captchaToken, 2048);
 
   if (parentName.length < 2 || !phone || phoneDigits.length < 7 || phoneDigits.length > 15) {
     return json({ ok: false, error: "Please check the required contact details." }, 400);
@@ -147,13 +206,16 @@ Deno.serve(async (request) => {
   if (enquiryType === "contact" && message.length < 3) {
     return json({ ok: false, error: "Please enter a message." }, 400);
   }
-  if (!turnstileToken) {
-    return json({ ok: false, error: "Secure verification is required." }, 400);
+  if (!captchaToken) {
+    return json(
+      { ok: false, error: "Secure verification is required." },
+      400
+    );
   }
 
   let captcha;
   try {
-    captcha = await verifyTurnstile(turnstileToken);
+    captcha = await verifyCaptcha(captchaToken);
   } catch {
     return json({ ok: false, error: "Secure verification is temporarily unavailable." }, 503);
   }
